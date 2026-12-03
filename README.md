@@ -1,0 +1,24 @@
+# ProGeeks Design Library
+
+Living idea bank for concept sites. Written for the builder (the luxury showcase agent): grab an idea, read its mechanics, build an original design from it.
+
+Rules of this library
+- Ideas and principles only. Never clone someone's actual design, copy assets, or reuse a layout 1:1. Every idea says what it is, when to use it, the mechanics (numbers where known), and a check.
+- Provenance is explicit. `Source:` = stated in a studied reel (see `sources/LOG.md`). `Builder extension:` = our own application or extrapolation, untested until a site proves it.
+- Each site gets its own concept. Pick 1 hero idea from `immersion/`, 3 to 5 from `motion/` and `interaction/`, then run `craft/prebuild-checklist.md`.
+
+Index
+| Need | File |
+|---|---|
+| Names for every effect, so you can specify them | `motion/effect-vocabulary.md` |
+| Timing, easing, entrances, stagger, arcs | `motion/timing-and-easing.md` |
+| Buttons, hover, tap targets, tooltips, popovers, numbers | `interaction/micro-interactions.md` |
+| Forms, errors, toasts, theme flash, images, links | `interaction/robustness-rules.md` |
+| Why a layout works (Hick, Von Restorff, Zeigarnik, peak-end ...) | `psychology/laws-to-layout.md` |
+| Loaders, first impression, scroll endings | `psychology/loading-and-endings.md` |
+| 3D, camera moves, parallax, panorama | `immersion/camera-depth-parallax.md` |
+| Fonts, accent colour, colour worlds | `type-color/type-and-color.md` |
+| Section patterns | `sections/section-patterns.md` |
+| Escape generic AI-looking output | `craft/anti-slop.md` |
+| Run before every build and every capture | `craft/prebuild-checklist.md` |
+| What was studied, what is queued | `sources/LOG.md` |
