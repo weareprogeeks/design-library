@@ -19,6 +19,15 @@ Index
 | 3D, camera moves, parallax, panorama | `immersion/camera-depth-parallax.md` |
 | Fonts, accent colour, colour worlds | `type-color/type-and-color.md` |
 | Section patterns | `sections/section-patterns.md` |
+| Fonts that do not look AI-made (his lists) | `type-color/fonts-not-ai-looking.md` |
+| Accent colour rules | `type-color/accent-color-rules.md` |
+| Typography CSS rules | `type-color/typography-css-rules.md` |
+| CSS craft and animation v2 | `interaction/ui-craft-css-rules.md` |
+| Animation principles for UI | `motion/animation-principles-ui.md` |
+| 30+ UX laws with layout moves | `psychology/ux-laws-catalog.md` |
+| Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
+| AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
+| 3D and shader libraries to try | `immersion/library-shortlist.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
