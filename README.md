@@ -28,6 +28,9 @@ Index
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
 | AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
+| Palette recipes by subject (60/30/10, named colours) | `type-color/palette-recipes.md` |
+| Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
+| Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |

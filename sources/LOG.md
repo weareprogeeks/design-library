@@ -20,8 +20,13 @@ Listed 111 posts from the grid, read 61 more captions (111 total read). Added 9 
 Skipped: about 40 founder-vlog and lifestyle posts from 2025.
 Not yet captured: caption text truncated after about 900 chars on a few reels (rest of lists partly read); video bodies of the accent series and "styles/unslop" reels; 8 posts in the grid (111 of 119 listed).
 
+## Session 3 (2026-12-04 night)
+Two new posts (Dgdf7OCBXHL portfolios list, Dgdfuk5BPBZ neo Swiss). First video-body study: sampled frames from the accent series (DfsTwyAxO_N, DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa) by pausing and seeking the video; read swatch names and hero frames. New files: type-color/palette-recipes.md, sections/concept-formula.md, type-color/graphic-styles.md.
+Method note: video.currentTime seek plus screenshot works; sample 2 to 3 frames per reel.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
-- Read the accent series video bodies (frames) to get concrete hex pairings.
+- Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
+- Hex values were unreadable in frames; try zooming the swatch region.
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.
 - Reference-site list from DgS-GIaSB0z: study each public site for principles (not layout).
