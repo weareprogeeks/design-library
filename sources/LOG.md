@@ -24,6 +24,9 @@ Not yet captured: caption text truncated after about 900 chars on a few reels (r
 Two new posts (Dgdf7OCBXHL portfolios list, Dgdfuk5BPBZ neo Swiss). First video-body study: sampled frames from the accent series (DfsTwyAxO_N, DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa) by pausing and seeking the video; read swatch names and hero frames. New files: type-color/palette-recipes.md, sections/concept-formula.md, type-color/graphic-styles.md.
 Method note: video.currentTime seek plus screenshot works; sample 2 to 3 frames per reel.
 
+## Session 4 (2026-12-05 night)
+No new posts. Frame study of DgF9OjDxYKD recovered the full 20 slop-indicator list (caption had none). DgA4Q2bxUEK (AI video styles) is about generated video styles in Higgsfield (pop art + anime etc.), prompt-driven; not website design, skipped. New file: craft/ai-slop-indicators-20.md.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
