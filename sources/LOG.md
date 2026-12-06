@@ -27,6 +27,9 @@ Method note: video.currentTime seek plus screenshot works; sample 2 to 3 frames 
 ## Session 4 (2026-12-05 night)
 No new posts. Frame study of DgF9OjDxYKD recovered the full 20 slop-indicator list (caption had none). DgA4Q2bxUEK (AI video styles) is about generated video styles in Higgsfield (pop art + anime etc.), prompt-driven; not website design, skipped. New file: craft/ai-slop-indicators-20.md.
 
+## Session 5 (2026-12-06 night)
+Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames sampled. New file: immersion/hover-and-reveal-effects.md. Effects 8 to 10 of the list and the sky tear/video ribbon visuals not captured.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
