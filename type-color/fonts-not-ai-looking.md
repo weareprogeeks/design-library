@@ -18,4 +18,4 @@ Source: reels DfsT4vkRM9H (part 1) and DfuhpYpxM96 (part 2). Lists as stated by 
 Inter, Roboto, Arial, Instrument Serif, Fraunces, Playfair Display, Geist, Space Grotesk, Bricolage Grotesque, Instrument Sans, JetBrains Mono, Space Mono.
 
 ## Builder note
-Our SAMA and NOVE builds used Fraunces (on his skip list). Newsreader is not on either list. For the next build pick from the lists above, or a free face close in spirit (EB Garamond for soft serif, Familjen Grotesk or Switzer for sans, IBM Plex Mono or Commit Mono for labels). Pair one serif with one sans or mono, nothing else.
+Our earlier concept builds used Fraunces (on his skip list). Newsreader is not on either list. For the next build pick from the lists above, or a free face close in spirit (EB Garamond for soft serif, Familjen Grotesk or Switzer for sans, IBM Plex Mono or Commit Mono for labels). Pair one serif with one sans or mono, nothing else.

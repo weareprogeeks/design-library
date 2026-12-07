@@ -25,7 +25,5 @@ Source: frames of reel DgF9OjDxYKD (read 2026-12-05). His caveat in the caption:
 | 19 | Sections fading on scroll: "slide up, fade in, repeat" | Choreograph per section: different reveal tied to content, not the same fade on every block |
 | 20 | Dithering (as a decorative default) | Only with a reason (material or concept) |
 
-## Check against our own builds (internal, Builder note)
-SAMA (sama.surge.sh) and NOVE (nove.surge.sh) likely hit several: slide-up/fade-in on every editorial element (19), a stat strip with "twelve / one / forty / zero" (17, if the numbers are not real), italic serif price and headline (5), sand/cream light world (4), numbered or labelled sections, Fraunces (see fonts note). Treat these as what the user's "design bad" verdict may have meant, to be verified against his own comments.
-
-Use as a final audit pass: list which of the 20 appear on the page; more than 3 means redesign that part.
+## How to use this list
+Run it as a final audit pass on any concept build: list which of the 20 appear on the page; more than 3 means redesign that part. Common traps on editorial luxury builds: slide-up/fade-in repeated on every element (19), stat strips with round numbers that are not real (17), italic serif headlines and prices by default (5), and sand/cream light worlds without a concept reason (4).
