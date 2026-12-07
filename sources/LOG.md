@@ -30,9 +30,14 @@ No new posts. Frame study of DgF9OjDxYKD recovered the full 20 slop-indicator li
 ## Session 5 (2026-12-06 night)
 Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames sampled. New file: immersion/hover-and-reveal-effects.md. Effects 8 to 10 of the list and the sky tear/video ribbon visuals not captured.
 
+## 2026-12-07 session 6
+- No new design-teaching posts since last session. The 8 new grid codes are comedy collabs (leonsilicon, povmaxxed, armcodes_), no design content. Repo is now public per the user's explicit exception; scrubbed client names and private details in commit 6b43062 before flipping visibility.
+- Captured effects 8 to 10 of Dgk94vUR6QG from the list card and frames: 8 swimming pixel animals, 9 season swap, 10 zoom into the screen. hover-and-reveal-effects.md updated, list now complete.
+- Frame-sampled both reference-site list reels (DgS-GIaSB0z ten sites, Dgdf7OCBXHL 10 portfolio components with full list card captured). New file: immersion/reference-site-patterns.md.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
 - Hex values were unreadable in frames; try zooming the swatch region.
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.
-- Reference-site list from DgS-GIaSB0z: study each public site for principles (not layout).
+- Reference-site list from DgS-GIaSB0z: optionally visit the public sites themselves for deeper mechanics (frames already mined).
