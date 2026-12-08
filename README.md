@@ -34,6 +34,7 @@ Index
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |
 | Hover effects (spotlight, heat map, halftone, ASCII) and liquid glass | `immersion/hover-and-reveal-effects.md` |
+| 10 more named effects (exploded view, before/after hero, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax, dither explosion) | `immersion/named-effects-part-2.md` |
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |

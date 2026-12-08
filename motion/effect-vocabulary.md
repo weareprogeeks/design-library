@@ -26,3 +26,23 @@ Source: reel DgYO7KYRrdQ (definitions). Mechanics columns are Builder extension 
 | Impact shake | Frame shakes when something lands | 3 to 4 oscillations, 6px decaying, 250ms | Reels only; avoid on production sites |
 
 Pairing rule (Builder extension): one signature effect per site, two supporting, the rest invisible. A page with 8 named effects reads as a template.
+
+## Stacking effects in layers (Source: reel DgnSFKdxbBO)
+
+Premium sites are built from named effect layers stacked on one canvas, not one effect alone. His demos label each site's stack:
+
+- Fashion editorial hero: grainy gradient base + prism warp on top.
+- Calligraphy site ("One stroke. No undo."): oversized background text used as a shape + a 3D bend on the surface.
+- Iceberg site ("Nine tenths unseen"): clouds layer + 3D parallax + god rays underwater; the scroll reveals the whole iceberg below the waterline (his caption: the scroll one took him the longest).
+
+Builder extension: order the stack from atmosphere (gradient, grain, clouds) to structure (parallax, 3D bend) to accent (prism, god rays). Every layer must survive alone: if removing one breaks the page, the layers were load-bearing, not decorative. Two to three layers is the ceiling; past that, motion fights itself.
+
+## Stacking effects in layers (Source: reel DgnSFKdxbBO)
+
+Premium sites are built from named effect layers stacked on one canvas, not one effect alone. His demos label each site's stack:
+
+- Fashion editorial hero: grainy gradient base + prism warp on top.
+- Calligraphy site ("One stroke. No undo."): oversized background text as a shape + a 3D bend on the surface.
+- Iceberg site ("Nine tenths unseen"): clouds layer + 3D parallax + god rays underwater; the scroll reveals the whole iceberg below the waterline (his caption: the scroll one took him the longest).
+
+Builder extension: order the stack from atmosphere (gradient, grain, clouds) to structure (parallax, 3D bend) to accent (prism, god rays). Every layer must survive alone: if removing one breaks the page, the layers were load-bearing, not decorative. Two to three layers is the ceiling; past that, motion fights itself.

@@ -41,6 +41,12 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - Frame-sampled 6 reels: the top dark AI UI promo (26K likes), a retro-digital abstract piece, a second dark AI chat promo, a light-mode travel-card piece, a portfolio montage, and a warm gradient/typography piece.
 - New file: motion/motion-promo-edit.md. Seven devices: dark UI promo world, element constellation assembly, morphing pill stack, device over atmosphere, retro-digital interludes, floating stat chips, serif overlay intro. All rewritten in original wording; no assets or layouts copied.
 
+## 2026-12-08 session 8 (11 PM wake)
+- Grid triage: DJrbdK7hugY (personal announcement) and DIWt7j-O40r (founder story, already covered) skipped. Sampled three reels.
+- DgnST0zRoB8 (Part 2, 12.3K likes): full 10-effect list captured from the list card plus demos. New file: immersion/named-effects-part-2.md. Overlaps deduped: liquid distortion cross-links reference-site-patterns.md; ASCII animation distinguished from the static ASCII reveal; 3D parallax cross-links camera-depth-parallax.md.
+- DgnSFKdxbBO (effects reel, comment-EFFECTS hook): three demo sites with their named effect stacks labelled. New section in motion/effect-vocabulary.md: stacking effects in layers, with layer ordering rule.
+- DgagkyvxnlO (micro-interaction taste quiz, IB Emil Kowalski): new section in interaction/micro-interactions.md: hover scale 1.02/150ms beats 1.05/300ms; animate every state change; confirmations stay next to the action.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
