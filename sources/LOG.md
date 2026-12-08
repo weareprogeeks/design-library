@@ -35,6 +35,12 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - Captured effects 8 to 10 of Dgk94vUR6QG from the list card and frames: 8 swimming pixel animals, 9 season swap, 10 zoom into the screen. hover-and-reveal-effects.md updated, list now complete.
 - Frame-sampled both reference-site list reels (DgS-GIaSB0z ten sites, Dgdf7OCBXHL 10 portfolio components with full list card captured). New file: immersion/reference-site-patterns.md.
 
+## 2026-12-08 session 7 (sunieo.ss7 study)
+- New study source assigned by the user: instagram.com/sunieo.ss7 (video-editor portfolio, 31 posts). Read-only study, same rules as charles.unemployed.
+- All 31 captions fetched and read: they carry no technique (all variants of "hire me as a video editor"). The teaching is inside the videos, so the study used frame-sampling.
+- Frame-sampled 6 reels: the top dark AI UI promo (26K likes), a retro-digital abstract piece, a second dark AI chat promo, a light-mode travel-card piece, a portfolio montage, and a warm gradient/typography piece.
+- New file: motion/motion-promo-edit.md. Seven devices: dark UI promo world, element constellation assembly, morphing pill stack, device over atmosphere, retro-digital interludes, floating stat chips, serif overlay intro. All rewritten in original wording; no assets or layouts copied.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.

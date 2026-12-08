@@ -24,6 +24,7 @@ Index
 | Typography CSS rules | `type-color/typography-css-rules.md` |
 | CSS craft and animation v2 | `interaction/ui-craft-css-rules.md` |
 | Animation principles for UI | `motion/animation-principles-ui.md` |
+| Video-editor promo techniques for web motion (dark UI worlds, element assembly, floating stat chips) | `motion/motion-promo-edit.md` |
 | 30+ UX laws with layout moves | `psychology/ux-laws-catalog.md` |
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
 | AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
