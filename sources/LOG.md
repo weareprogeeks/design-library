@@ -47,6 +47,10 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - DgnSFKdxbBO (effects reel, comment-EFFECTS hook): three demo sites with their named effect stacks labelled. New section in motion/effect-vocabulary.md: stacking effects in layers, with layer ordering rule.
 - DgagkyvxnlO (micro-interaction taste quiz, IB Emil Kowalski): new section in interaction/micro-interactions.md: hover scale 1.02/150ms beats 1.05/300ms; animate every state change; confirmations stay next to the action.
 
+## 2026-12-09 session 9 (11 PM wake)
+- Grid scan: 4 new posts. Dgs1t29hTzh (botanical poster build-up), Dgs1esqSXBx (paywall 0 to 10), DgqLCtXhimk (four poster concepts) sampled. DgvECilxxxj is a paid partnership ad (dubbing tool), no design content, skipped.
+- New file: sections/poster-and-paywall-craft.md (6-step poster build, museum-label micro-text, old-art recombination, treatment pairing, paywall anatomy).
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.

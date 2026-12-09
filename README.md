@@ -36,6 +36,7 @@ Index
 | Hover effects (spotlight, heat map, halftone, ASCII) and liquid glass | `immersion/hover-and-reveal-effects.md` |
 | 10 more named effects (exploded view, before/after hero, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax, dither explosion) | `immersion/named-effects-part-2.md` |
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |
+| Poster build-up order, museum-label micro-text, paywall anatomy (0 to 10) | `sections/poster-and-paywall-craft.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
