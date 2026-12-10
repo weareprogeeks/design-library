@@ -24,12 +24,13 @@ Index
 | Typography CSS rules | `type-color/typography-css-rules.md` |
 | CSS craft and animation v2 | `interaction/ui-craft-css-rules.md` |
 | Animation principles for UI | `motion/animation-principles-ui.md` |
+| 20 UI motion recipes with exact numbers (press scale, stagger, exits, masks, rubber band) | `motion/ui-motion-recipes-20.md` |
 | Video-editor promo techniques for web motion (dark UI worlds, element assembly, floating stat chips) | `motion/motion-promo-edit.md` |
 | 30+ UX laws with layout moves | `psychology/ux-laws-catalog.md` |
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
 | AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
-| Palette recipes by subject (60/30/10, named colours) | `type-color/palette-recipes.md` |
+| Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family) | `type-color/palette-recipes.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |

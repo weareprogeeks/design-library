@@ -51,9 +51,15 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - Grid scan: 4 new posts. Dgs1t29hTzh (botanical poster build-up), Dgs1esqSXBx (paywall 0 to 10), DgqLCtXhimk (four poster concepts) sampled. DgvECilxxxj is a paid partnership ad (dubbing tool), no design content, skipped.
 - New file: sections/poster-and-paywall-craft.md (6-step poster build, museum-label micro-text, old-art recombination, treatment pairing, paywall anatomy).
 
+## 2026-12-10 session 10 (11 PM wake)
+- Grid scan: 129 posts (was 119 at session 1). No new posts since session 9; newest is still Dgs1t29hTzh. Worked the queue instead.
+- DfXKRDQRBS_ ("20 Ways to Make Beautiful AI Animations", 54.5s, short caption, ideas on screen): the full 20-item list card was captured at 53s, plus before/after panels at 9s (press feedback), 39s (exit timing), 42s (overlap old/new), 44s (mask vs fade), 47s (icon crossfade). New file: motion/ui-motion-recipes-20.md. Items 1, 9 and 15 overlap DgQVS1SR235 (timing-and-easing.md); the other 17 are new.
+- Dd4A1_BRZeo ("$200k/mo app founder", 63s) is a talking-head build-in-public reel about building with AI, no design teaching. Sampled 20 frames by mistake and confirmed it; skipped.
+- Queue item closed: accent-series hexes. Scaling the video element (`transform: scale(4.5)` with `transform-origin` on the swatch) made every hex readable. DfsTwyAxO_N yields black #020106, white #F2EFEA, hot pink #FF2E8A (earbuds) and violet #3F066D, white #F4F2F6, acid lime #C3F53A (sneakers), plus the three-products-one-template card at 15s. type-color/palette-recipes.md updated with the hexes, the accent-swap family section and the reading method.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
-- Hex values were unreadable in frames; try zooming the swatch region.
+- Hex values were unreadable in frames; CLOSED 2026-12-10, zoom method recorded in type-color/palette-recipes.md. About 7 accent reels still unsampled for their own hex sets (DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa and others).
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.
 - Reference-site list from DgS-GIaSB0z: optionally visit the public sites themselves for deeper mechanics (frames already mined).
