@@ -30,7 +30,7 @@ Index
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
 | AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
-| Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family) | `type-color/palette-recipes.md` |
+| Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule) | `type-color/palette-recipes.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |
@@ -38,6 +38,7 @@ Index
 | 10 more named effects (exploded view, before/after hero, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax, dither explosion) | `immersion/named-effects-part-2.md` |
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |
 | Poster build-up order, museum-label micro-text, paywall anatomy (0 to 10) | `sections/poster-and-paywall-craft.md` |
+| Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |

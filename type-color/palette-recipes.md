@@ -11,12 +11,25 @@ Source: frames from his accent series (reels DfsTwyAxO_N, DfzqwB3y0vS, DgA1lE8xW
 | Rhythmic gymnastics | Petrol blue | Ivory | Saffron gold | Dark teal base, warm gold ribbon, ivory type |
 | Coffee | Deep teal | Cream | Bean brown (photo) | Complement of the product (brown beans) as the base, cream for type |
 | Sneakers | Violet `#3F066D` | White `#F4F2F6` | Acid yellow-green `#C3F53A` | Complementary pair at full saturation, brutalist |
+| Theatre season (dark page) | Bottle green `#0F372B` | Bone `#EFE7DA` | Vermilion `#EB392B` | Cool, deep page with one warm accent at full strength; the accent is the only warm thing on screen, and it sits on the one moving object |
+| Gig poster (paper page) | Cream paper `#F8DBC1` | Riso teal `#1D646C` | Fluorescent pink `#EA4F88` | Warm paper base, cool ink for the type, hot pink kept inside the halftone photo |
+| Ski resort (sky page) | Glacier blue `#62A7EA` | Navy `#0C1B48` | Lemon `#F2EA1E` | Light cool base, deep navy for type, one high-energy accent on the product and the badge |
 
 Rules read off these frames (Builder extension):
 - The accent is the colour of the thing that carries the story, not a brand default.
 - Base and type come from the same family as the product material.
 - Three swatches maximum on screen. Name colours like a material (saffron gold, petrol blue, iron brown, raw clay, celadon); naming forces specificity.
 - Dark worlds: glow or metallic accent with particles. Light worlds: one deep, earthy dark for type and button.
+
+## The temperature rule
+
+Source: reels DfzqwB3y0vS (theatre), DgA1lE8xWcG (gig poster), DfuhfgpRQxa (ski resort), all three sampled 2026-12-11. His one-line version: a warm page takes a cool accent, a cool page takes a warm accent.
+
+Mechanics:
+- Judge the page temperature first, then pick the accent from the opposite side of the wheel. Bottle green and navy are cool fields, so the accents are vermilion and lemon. Cream paper is warm, so the type and the accent are cool teal and pink.
+- The accent stays at full saturation even when the field is muted. The theatre page is a desaturated dark green; the vermilion is not muted to match it. Muting both is what makes a palette look muddy.
+- Keep the ratio roughly 60 field / 30 paper or ink / 10 accent (his caption: 60/30/10 works on landing pages too). The accent is allowed to be a photographic object rather than a flat fill; the dancer in red and the pink saxophone both do the accent's job.
+- Two cool colours plus one warm accent, or two warm plus one cool. Three colours on the card, and the third one is the only loud one.
 
 ## One layout, accent swapped (the family trick)
 

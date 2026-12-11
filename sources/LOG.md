@@ -57,6 +57,16 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - Dd4A1_BRZeo ("$200k/mo app founder", 63s) is a talking-head build-in-public reel about building with AI, no design teaching. Sampled 20 frames by mistake and confirmed it; skipped.
 - Queue item closed: accent-series hexes. Scaling the video element (`transform: scale(4.5)` with `transform-origin` on the swatch) made every hex readable. DfsTwyAxO_N yields black #020106, white #F2EFEA, hot pink #FF2E8A (earbuds) and violet #3F066D, white #F4F2F6, acid lime #C3F53A (sneakers), plus the three-products-one-template card at 15s. type-color/palette-recipes.md updated with the hexes, the accent-swap family section and the reading method.
 
+## 2026-12-11 session 11 (11 PM wake)
+- Grid scan: 129 posts, no new posts since session 9 (newest still Dgs1t29hTzh). Worked the queue.
+- Queue item closed: three accent reels sampled at t=4.0 with the swatch zoom (scale 3.2, transform-origin on the card).
+  - DfzqwB3y0vS (49.6K): theatre season page. Bottle green #0F372B field, Bone #EFE7DA, Vermilion #EB392B on the dancer only.
+  - DgA1lE8xWcG (24.9K): gig poster page. Cream paper #F8DBC1, Riso teal #1D646C type, fluorescent pink #EA4F88 inside the photo.
+  - DfuhfgpRQxa (470K, his biggest): ski resort page. Glacier blue #62A7EA, Navy #0C1B48, Lemon #F2EA1E on passes and badge.
+- type-color/palette-recipes.md: three new palette rows with real hexes, plus a new "The temperature rule" section (cool page takes a warm accent and vice versa, accent stays at full saturation, 60/30/10 on landing pages, accent may be a photographic object rather than a fill).
+- New file: sections/poster-page-anatomy.md. The nine-band printed-poster skeleton these three builds share (brand line, caps nav row, display block, single subject crossing the type, micro-meta strip, rotated badge, footer meta, index counter, one pill action), the ~20:1 type ratio that carries it, build rules in CSS, mobile collapse, and three checks. Cross-linked to poster-and-paywall-craft.md and palette-recipes.md.
+- README index updated for the new file and the palette row description.
+
 ## Queue
 - 8 posts unlisted; re-scroll the grid.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
