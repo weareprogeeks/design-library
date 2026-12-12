@@ -22,3 +22,11 @@ When to use: any single-value input on a concept site (price slider, guest count
 
 ## Colour accent on interaction
 Reel DgNmTzKSNAB (matcha palette) is about one accent per component. Builder extension: pick the accent from the product itself (matcha green, ember orange, gold) and let it appear only on the active state.
+
+## Overflow menus and icon meaning (Source: reel Dgxg02jRa5X, design lore)
+
+He tells the origin of the hamburger/overflow icon: Xerox Star, 1981, Norm Cox had about 16x16 pixels left for the "rest of the commands", so he drew the list it opens rather than a symbol for it. Xerox's own spec called those items "less frequently used, miscellaneous commands", and when a window got narrower the buttons that no longer fit went in there too.
+
+Builder extension, the two rules that follow:
+- An icon for an overflow should be a picture of what it opens, not a metaphor. Three lines for a list, a chevron for a drawer.
+- Overflow absorbs what does not fit; do not shrink the controls to keep everything visible. On narrow widths move secondary actions into the menu and keep one primary action on screen, and let the same menu hold the rarely used items at every width so its contents never surprise the user.

@@ -67,8 +67,16 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - New file: sections/poster-page-anatomy.md. The nine-band printed-poster skeleton these three builds share (brand line, caps nav row, display block, single subject crossing the type, micro-meta strip, rotated badge, footer meta, index counter, one pill action), the ~20:1 type ratio that carries it, build rules in CSS, mobile collapse, and three checks. Cross-linked to poster-and-paywall-craft.md and palette-recipes.md.
 - README index updated for the new file and the palette row description.
 
+## 2026-12-12 session 12 (11 PM wake)
+- Grid scan: 132 posts (was 129), three new posts: Dg0WQMtxyRg, Dg0WMxQxsHx, Dgxg02jRa5X. All three sampled.
+- Dg0WQMtxyRg (16.3K, "Which layer would you have stopped at?", #editorialbrutalism): a brutalist photo-festival poster built in six passes, captions on screen. Frames at 0.5s "the grid", 2.0s "in one cell", 5.1s "3 times", 8.2s "headline", 11.2s "Now color grade", 14.3s "is called", 16.9s variants wall (14 variants around the winner). New file: sections/brutalist-layered-poster.md (layer order, mechanics per layer, the stop rule, web-hero translation, reveal timings).
+- Dg0WMxQxsHx (4,100, "20 High Craft Transitions AI Won't Do Unless You Ask", IB: Jakub Antalik): the full 20-item list card plus eight on-screen annotations (staggered digits, landing on the button, heavy blur, smaller last shake, blurred cross-fade, edge glow, leaves faster than it arrives, arrow opening up). New file: motion/high-craft-transitions-20.md (names, annotations, per-item timings, when to use, overlap with ui-motion-recipes-20.md). Items 13/14 and 18/20 are partly cropped or animating in the reel; recorded as approximate.
+- Dgxg02jRa5X (20.3K, #designlore): origin of the overflow/menu icon (Xerox Star 1981, Norm Cox, 16x16, "less frequently used miscellaneous commands"). Not a build reel; recorded as a short section in interaction/micro-interactions.md with the two rules it implies (icon is a picture of what it opens; overflow absorbs what does not fit).
+- type-color/palette-recipes.md: one new row for the duotone poster (white, black ink, violet duotone approximate) noting that the grade replaces a third flat colour.
+- README index updated for both new files.
+
 ## Queue
-- 8 posts unlisted; re-scroll the grid.
+- Grid is now at 132 posts; the grid scan picks up new codes each session.
 - Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
 - Hex values were unreadable in frames; CLOSED 2026-12-10, zoom method recorded in type-color/palette-recipes.md. About 7 accent reels still unsampled for their own hex sets (DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa and others).
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.

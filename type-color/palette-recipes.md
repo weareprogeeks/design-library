@@ -14,6 +14,7 @@ Source: frames from his accent series (reels DfsTwyAxO_N, DfzqwB3y0vS, DgA1lE8xW
 | Theatre season (dark page) | Bottle green `#0F372B` | Bone `#EFE7DA` | Vermilion `#EB392B` | Cool, deep page with one warm accent at full strength; the accent is the only warm thing on screen, and it sits on the one moving object |
 | Gig poster (paper page) | Cream paper `#F8DBC1` | Riso teal `#1D646C` | Fluorescent pink `#EA4F88` | Warm paper base, cool ink for the type, hot pink kept inside the halftone photo |
 | Ski resort (sky page) | Glacier blue `#62A7EA` | Navy `#0C1B48` | Lemon `#F2EA1E` | Light cool base, deep navy for type, one high-energy accent on the product and the badge |
+| Photo festival (duotone poster) | White `#FFFFFF` | Black ink `#0A0A0A` | Violet duotone, approx `#4B2A8A` shadows to `#CBB8F0` highlights | Two inks plus one graded photo; the grade carries all the colour so no third flat colour is needed |
 
 Rules read off these frames (Builder extension):
 - The accent is the colour of the thing that carries the story, not a brand default.

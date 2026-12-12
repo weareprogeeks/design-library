@@ -25,6 +25,7 @@ Index
 | CSS craft and animation v2 | `interaction/ui-craft-css-rules.md` |
 | Animation principles for UI | `motion/animation-principles-ui.md` |
 | 20 UI motion recipes with exact numbers (press scale, stagger, exits, masks, rubber band) | `motion/ui-motion-recipes-20.md` |
+| 20 high-craft transitions with the detail that sells each (staggered digits, local confetti, blur-cleared check) | `motion/high-craft-transitions-20.md` |
 | Video-editor promo techniques for web motion (dark UI worlds, element assembly, floating stat chips) | `motion/motion-promo-edit.md` |
 | 30+ UX laws with layout moves | `psychology/ux-laws-catalog.md` |
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
@@ -39,6 +40,7 @@ Index
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |
 | Poster build-up order, museum-label micro-text, paywall anatomy (0 to 10) | `sections/poster-and-paywall-craft.md` |
 | Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
+| Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
