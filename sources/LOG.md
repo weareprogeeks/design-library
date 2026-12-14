@@ -75,9 +75,17 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - type-color/palette-recipes.md: one new row for the duotone poster (white, black ink, violet duotone approximate) noting that the grade replaces a third flat colour.
 - README index updated for both new files.
 
+## 2026-12-13 session 13 (11 PM wake)
+- Grid scan: 135 posts (was 132). Three new: Dg5ThLByVmU, Dg2mDu4Rx75, Dg2lv45x6c4. All three studied.
+- Dg2mDu4Rx75 (5,794, "17 Design Polish Tips to Give Claude (Before you publish)", #uidesign #designdetails): full 17-item list card captured, plus five before/after demo cards (10 fps vs 60 fps choppy motion, straight fade hard line, keep the meaning change the shade, not everyone can see red, keyboard users lose their place). New file: craft/polish-audit-17.md, with the web mechanics for each item, an audit order and greyscale / tab / 320px checks.
+- Dg5ThLByVmU (1,568, "10 underrated tips to unslop your website"): a numbered 1/10 to 10/10 list over a dark dashboard hero. 8 of the 10 labels read (a border, pulsing green dots, visual hierarchy, the spacing, elegant gradient, stagger, depth, the product); items 1 and 8 unread, marked in the file. Recorded as a new section in craft/anti-slop.md as the "additions" counterpart to the removals list, including the pulsing-dots tension between the two reels and how we resolve it.
+- Dg2lv45x6c4 (3,406, "plain flower photo into a neo-Swiss poster"): 15.6s, the whole build is on screen. Seven-step build order, type ratio, value structure and the variant wall. New file: sections/neo-swiss-photo-poster.md, cross-linked to type-color/graphic-styles.md, with the CSS for the grade, the vertical CJK type and the micro box.
+- README index updated for both new files.
+
 ## Queue
-- Grid is now at 132 posts; the grid scan picks up new codes each session.
-- Remaining accent reels (about 8) and the 'styles', 'unslop', 'laws' reels: sample frames.
+- Grid is now at 135 posts; the grid scan picks up new codes each session.
+- Remaining accent reels (about 8) and the 'styles', 'laws' reels: sample frames. The 'unslop' reel was sampled in session 13.
+- Re-read items 1 and 8 of Dg5ThLByVmU (10 unslop tips) when the reel comes up again.
 - Hex values were unreadable in frames; CLOSED 2026-12-10, zoom method recorded in type-color/palette-recipes.md. About 7 accent reels still unsampled for their own hex sets (DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa and others).
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.
 - Reference-site list from DgS-GIaSB0z: optionally visit the public sites themselves for deeper mechanics (frames already mined).
