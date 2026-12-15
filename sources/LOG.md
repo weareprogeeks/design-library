@@ -82,10 +82,15 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - Dg2lv45x6c4 (3,406, "plain flower photo into a neo-Swiss poster"): 15.6s, the whole build is on screen. Seven-step build order, type ratio, value structure and the variant wall. New file: sections/neo-swiss-photo-poster.md, cross-linked to type-color/graphic-styles.md, with the CSS for the grade, the vertical CJK type and the micro box.
 - README index updated for both new files.
 
+## 2026-12-15 session 14 (11 PM wake)
+- Grid scan: 136 posts (was 135). One new post, Dg8Al3cSaoM, posted about an hour before the session (3,916 likes, 563 comments, 1,830 saves at read time).
+- Dg8Al3cSaoM ("Would anyone scroll just for your footer?", IB: Yasir Noori): eight footers in one template with a different illustration band each. Full list card read: line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain. Nine frames sampled, each treatment tied to its demo except the train-station illustration, which is recorded as the engraving reading. New file: sections/footer-design-8.md with the shared five-part anatomy, a treatment table with when-to-use and mechanics, the peak-end reason it works, a build order and three checks.
+- Queue item closed: re-read items 1 and 8 of Dg5ThLByVmU. They are auto-captions of continuous narration, not labels on a list card, so craft/anti-slop.md now carries that correction plus the two recovered fragments ("just go ahead ... and delete it" over a selection box on the whole hero, and "everything at once" as the anti-pattern the stagger fixes).
+- README index updated for the new file.
+
 ## Queue
-- Grid is now at 135 posts; the grid scan picks up new codes each session.
+- Grid is now at 136 posts; the grid scan picks up new codes each session.
 - Remaining accent reels (about 8) and the 'styles', 'laws' reels: sample frames. The 'unslop' reel was sampled in session 13.
-- Re-read items 1 and 8 of Dg5ThLByVmU (10 unslop tips) when the reel comes up again.
 - Hex values were unreadable in frames; CLOSED 2026-12-10, zoom method recorded in type-color/palette-recipes.md. About 7 accent reels still unsampled for their own hex sets (DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa and others).
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.
 - Reference-site list from DgS-GIaSB0z: optionally visit the public sites themselves for deeper mechanics (frames already mined).

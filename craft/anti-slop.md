@@ -29,7 +29,7 @@ Read labels, in order:
 9. "Stagger"
 10. "some depth", then "the product" (the last beat ends on the product itself)
 
-Items 1 and 8 are unread: the reel moves fast and the two captures taken for them landed on the same frame. Treat the list as 8 of 10 confirmed and re-read the two gaps if the reel comes up again.
+Correction, session 14: those lines are not item labels on a list card, they are his auto-captions of continuous speech. The reel has a 1/10 to 10/10 counter and his narration underneath, so the words above are the tips as he says them, not a written list, and pinning each fragment to a number is approximate. Re-read in session 14 added two more fragments: over 1/10 he says "just go ahead ... and delete it" while a selection box covers the whole hero (the first move is deleting what was generated and starting over), and over 9/10 he says "everything at once" (stagger instead of animating everything at the same time). So the ten moves are: delete and rebuild, a border, pulsing status dots, visual hierarchy, the spacing, an elegant gradient for depth, the stagger, depth, and ending on the product.
 
 ### The one real tension, and how we resolve it
 Indicator 10 in the slop list says pulsing green dots are slop ("drop unless real"). Tip 3 here adds them as a craft move. Both are his. The difference is whether the state behind the dot is real: a dot that pulses next to a live, changing status is information, a dot that pulses next to invented copy is decoration. Builder extension: keep the dot only if it is wired to a state that can actually change, and let it animate on the change rather than looping forever.

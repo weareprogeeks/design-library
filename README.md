@@ -35,6 +35,7 @@ Index
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |
+| Footer as a destination: shared anatomy plus 8 illustration treatments (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain) | `sections/footer-design-8.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |
 | Pre-publish audit: 17 design polish tips with the web mechanics for each | `craft/polish-audit-17.md` |
 | Hover effects (spotlight, heat map, halftone, ASCII) and liquid glass | `immersion/hover-and-reveal-effects.md` |
