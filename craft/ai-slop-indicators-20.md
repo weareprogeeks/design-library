@@ -27,3 +27,6 @@ Source: frames of reel DgF9OjDxYKD (read 2026-12-05). His caveat in the caption:
 
 ## How to use this list
 Run it as a final audit pass on any concept build: list which of the 20 appear on the page; more than 3 means redesign that part. Common traps on editorial luxury builds: slide-up/fade-in repeated on every element (19), stat strips with round numbers that are not real (17), italic serif headlines and prices by default (5), and sand/cream light worlds without a concept reason (4).
+
+## Companion file
+`craft/ai-trends-20.md` names the same vocabulary as a trend list, with the craft-versus-slop test for each item and the demos from the reel. His own framing there: a trend is not slop by itself, the intent decides. Use the two together: this file to strip the defaults out, that file to decide whether a named trend earns its place.

@@ -38,6 +38,7 @@ Index
 | Footer as a destination: shared anatomy plus 8 illustration treatments (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain) | `sections/footer-design-8.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |
 | Pre-publish audit: 17 design polish tips with the web mechanics for each | `craft/polish-audit-17.md` |
+| The 20 AI design trends with a craft-versus-slop test for each | `craft/ai-trends-20.md` |
 | Hover effects (spotlight, heat map, halftone, ASCII) and liquid glass | `immersion/hover-and-reveal-effects.md` |
 | 10 more named effects (exploded view, before/after hero, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax, dither explosion) | `immersion/named-effects-part-2.md` |
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |

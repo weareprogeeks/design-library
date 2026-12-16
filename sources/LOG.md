@@ -88,9 +88,16 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - Queue item closed: re-read items 1 and 8 of Dg5ThLByVmU. They are auto-captions of continuous narration, not labels on a list card, so craft/anti-slop.md now carries that correction plus the two recovered fragments ("just go ahead ... and delete it" over a selection box on the whole hero, and "everything at once" as the anti-pattern the stagger fixes).
 - README index updated for the new file.
 
+## 2026-12-16 session 15 (11 PM wake)
+- Grid scan: 136 posts, no new posts since session 14 (newest still Dg8Al3cSaoM). Worked the short-caption queue.
+- Triaged five queued reels by caption: DdoghP_xAkZ, DdrFa3Dxabz, DdtxTeKxPEX, DdZRxaRRH7p, DdeYnPFx03n are all build-in-public / founder-story posts (#buildinpublic #founderstory), no design teaching. Recorded here so future sessions stop re-opening them.
+- DfaBWoQB1Hk (2,921 likes, 27s, "Honestly i do like most of these trends"): the full 20-item "20 AI Design Trends (in under 30 seconds)" card, 19 of 20 names legible (item 19 stayed blank on every frame), plus six demo cards (dithering poster, Monet background headline, Instrument Serif specimen, three pulsing status pills, three icon cards, pretext text wrapping). New file: craft/ai-trends-20.md, with what each trend is, the craft condition, the slop condition, the demos, and the four rules for using it. His own pinned comment frames the file: a trend is not slop by itself, the intent decides.
+- craft/ai-slop-indicators-20.md now carries a companion note pointing at the new file; README index updated.
+
 ## Queue
 - Grid is now at 136 posts; the grid scan picks up new codes each session.
-- Remaining accent reels (about 8) and the 'styles', 'laws' reels: sample frames. The 'unslop' reel was sampled in session 13.
+- Remaining accent reels (about 8) and the 'styles', 'laws' reels: sample frames. The 'unslop' reel was sampled in session 13, the 'trends' reel in session 15.
+- Founder-story reels are triaged and skipped: DdoghP_xAkZ, DdrFa3Dxabz, DdtxTeKxPEX, DdZRxaRRH7p, DdeYnPFx03n.
 - Hex values were unreadable in frames; CLOSED 2026-12-10, zoom method recorded in type-color/palette-recipes.md. About 7 accent reels still unsampled for their own hex sets (DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa and others).
 - About 25 listed reels have short captions only (e.g. DfXKRDQRBS_, DfaBWoQB1Hk, Dd4A1_BRZeo, DdtxTeKxPEX, DdoghP_xAkZ, DdrFa3Dxabz, DdZRxaRRH7p, DdeYnPFx03n); the ideas are on-screen. Next step: sample frames and read on-screen text and comments.
 - Reference-site list from DgS-GIaSB0z: optionally visit the public sites themselves for deeper mechanics (frames already mined).
