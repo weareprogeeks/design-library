@@ -23,6 +23,7 @@ Index
 | Accent colour rules | `type-color/accent-color-rules.md` |
 | Typography CSS rules | `type-color/typography-css-rules.md` |
 | CSS craft and animation v2 | `interaction/ui-craft-css-rules.md` |
+| Dark mode as an elevation ladder, not a flip: Apple's surface values, contrast pairs, warm variant | `interaction/dark-mode-elevation.md` |
 | Animation principles for UI | `motion/animation-principles-ui.md` |
 | 20 UI motion recipes with exact numbers (press scale, stagger, exits, masks, rubber band) | `motion/ui-motion-recipes-20.md` |
 | 20 high-craft transitions with the detail that sells each (staggered digits, local confetti, blur-cleared check) | `motion/high-craft-transitions-20.md` |

@@ -14,3 +14,22 @@ Source: reel Dfzq7tSSEER (typography rules, caption partly read) and Dfh24cUh4KF
 - Card titles: clamp to 2 lines with -webkit-line-clamp: 2.
 - Numbers: tabular figures (DfPruJSxggG).
 - Orphans: avoid a paragraph's lone last line stranded on the next column or page (Dfh24cUh4KF). Builder extension: text-wrap: balance on headings, pretty on paragraphs.
+
+## Orphan and widow control, with the CSS
+Source: reel `Dg-fQmuSorK` by charles.unemployed, 22.7s, 15 Dec 2026. At read time 2,422 likes, 18 comments, 26 reposts, 647 shares. Caption: "once you notice one word sitting alone at the end of a headline, you'll see it everywhere ... on a slide or a post, just move a word down yourself. on a site the lines change w/ every screen size, so let text wrap do it for you (it's in figma's type settings now too) ... Comment TEXTWRAP and I'll send you both settings + the CSS 📝 IB: @joshpuckett".
+
+What the frames show:
+- t=3: three poster cards in hand, the lone word boxed in red on each ("What I eat / on a busy / **day**", "Goals for / **June**", "Plants that are hard to / **kill**").
+- t=9: a cream site block, the headline's last word boxed ("Our rye loaves / return after the oven / **repair**") and the body's last word boxed ("...behind the **counter.**").
+- t=16: a Figma-style panel headed "Text wrap" with two rows, "Headline: Auto" and "Paragraph: Pretty".
+
+The rule: a headline that ends on one short word looks unbalanced, and on the web you cannot fix it by hand because the line breaks change with every width. Let the browser do it.
+
+The CSS, checked on MDN the same day:
+- `text-wrap: balance` on headings. Balances characters per line. Computationally bounded, so it applies only to short blocks: about six lines in Chromium, ten in Firefox. Headings only, never body copy.
+- `text-wrap: pretty` on paragraphs. Same wrapping as normal but a slower algorithm that avoids a bad last line.
+- Both are baseline and widely available across browsers since March 2024.
+
+Figma now exposes a text-wrap control in its type settings; the reel's frame shows a two-row panel. Whether its labels map exactly to the CSS values is not established from the frame.
+
+Check: at 320, 768 and 1440 wide, does any headline end on a single short word, and has balancing pushed a two-line heading to three?

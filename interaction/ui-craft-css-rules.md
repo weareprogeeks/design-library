@@ -9,7 +9,7 @@ Design
 - Icons: stroke width matches the adjacent text weight.
 - Carousels: fade edges with mask: linear-gradient(90deg, transparent, black 15% 85%, transparent).
 - Icon swaps: blur the outgoing icon as it fades (filter: blur(4px)).
-- Dark mode: show depth with lighter surfaces, shadows barely show.
+- Dark mode: show depth with lighter surfaces, shadows barely show. The full ladder with Apple's values, contrast pairs and a warm variant is in `interaction/dark-mode-elevation.md`.
 - Full-height sections: 100dvh, not 100vh (Safari).
 - Product shots on white: mix-blend-mode: multiply so the white disappears.
 
