@@ -46,6 +46,7 @@ Index
 | Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
+| Fix a generated page: the five-tool unslop pipeline, its order, and the catalogue-plate look | `craft/unslop-pipeline-5-tools.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |

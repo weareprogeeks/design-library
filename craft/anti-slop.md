@@ -37,3 +37,6 @@ Indicator 10 in the slop list says pulsing green dots are slop ("drop unless rea
 ### How we use the additions
 - A border, the spacing audit and visual hierarchy are the cheap wins on a dark dashboard or product hero: one hairline container edge, one measured spacing rhythm, one clear primary element.
 - Stagger and depth are the two that make a static hero feel authored, and both already have numbers in `motion/timing-and-easing.md` and `motion/ui-motion-recipes-20.md`. Use those, not the reel's unquantified version.
+
+## Companion: the five-tool pipeline
+`craft/unslop-pipeline-5-tools.md` covers the repair pass as tools: a design system before a look, one custom detail, a style comparison on one page, a component registry for the utility parts, and a measured audit last. The build order there is ours, not the reel's.
