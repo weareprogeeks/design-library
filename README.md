@@ -46,5 +46,7 @@ Index
 | Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
+| A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
+| Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |

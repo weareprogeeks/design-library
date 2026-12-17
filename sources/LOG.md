@@ -1,6 +1,7 @@
 # Source log
 
 Studied account: instagram.com/charles.unemployed (public profile, 119 posts listed, handle only, ideas extracted, no assets copied).
+Second studied account: instagram.com/setupsai (public profile, 1,162 posts, handle only, ideas extracted, no assets copied), session 16.
 
 ## Session 1 (2026-12-03)
 Read full captions of 50 reels. Design-bearing captions captured (ideas now in the library):
@@ -94,8 +95,19 @@ Two new posts (Dgk94vUR6QG 10 website effects, Dgfx4aiRZ6m liquid glass). Frames
 - DfaBWoQB1Hk (2,921 likes, 27s, "Honestly i do like most of these trends"): the full 20-item "20 AI Design Trends (in under 30 seconds)" card, 19 of 20 names legible (item 19 stayed blank on every frame), plus six demo cards (dithering poster, Monet background headline, Instrument Serif specimen, three pulsing status pills, three icon cards, pretext text wrapping). New file: craft/ai-trends-20.md, with what each trend is, the craft condition, the slop condition, the demos, and the four rules for using it. His own pinned comment frames the file: a trend is not slop by itself, the intent decides.
 - craft/ai-slop-indicators-20.md now carries a companion note pointing at the new file; README index updated.
 
+## 2026-12-17 session 16 (daytime assignment: setupsai)
+Requested by the user via main: "Another gem for you to learn and add to design library", same treatment as charles.unemployed, with every observation cited to a post or frame and no layout traced.
+- Profile read: setupsai (Tony Chen), 1,162 posts, 3.9M followers, 204 following, reel creator, bio "Daily #tech and #ai tips". Grid scan returned 156 post and reel codes (lazy grid, so a window not the archive); first 12 tiles classify as 10 reels and 2 pinned 2024 desk-setup carousels (C6MBaAPLYZL, C6aVQlBLwR_).
+- What the account is: one daily numbered series, "Powerful websites you should know (part N)", about 1,240 parts deep, 10.5 to 13.1s reels of a working web toy filmed inside a real browser. Captions read on 6 consecutive posts: parts 1235 to 1240.
+- Frame studies: DhAfdi0B-OI (part 1240, 13.07s, 5,813 likes / 1,953 saves) at 0.02, 0.12, 0.35, 0.65, 0.92; Dg98AQbg8NM (1239) at 0.03 and 0.55; Dg41d5CNbmr (1237) at 0.03 and 0.55; DeZQO9KPa6U (1175, 12 Oct) at 0.42; Da2j_4VpeNK (1087, 16 Jul) at 0.48. Format is identical at all three dates: fixed desk camera, three-line all-caps white lockup at about 42 percent of frame height, then a full-frame vertical crop of the site with browser chrome kept.
+- New file: sources/setupsai.md (account study: visual system, type, grid, colour, screen layout, recognisability, engagement table, caption grammar, honest sampling limits).
+- New file: sections/serialized-series-unit.md (the buildable technique: locked frame with one variable, counter in the lockup, framed window as hero, rotating colour world in a fixed neutral ground, the lockup type recipe with CSS, the 13-second structure mapped to a page, caption grammar, build-for-the-save, and where each part does NOT belong on a luxury concept site).
+- Measured numbers recorded: title block about 70 percent of frame width and 9 percent of height at 42 percent down; demo full-bleed with a 1 percent top and 4 percent bottom desk mat; saves 22 to 56 percent of likes across the sampled posts.
+- Sampling honesty: 6 captions, 5 reels frame-sampled, 1 pinned carousel, 12 grid tiles classified, out of 1,162 posts. Older-archive coverage is three points only. Font identification is a pixel reading. DhAfdi0B-OI seeks at 0.02 and 0.12 returned duplicate frames.
+
 ## Queue
 - Grid is now at 136 posts; the grid scan picks up new codes each session.
+- setupsai (1,162 posts) is sampled, not covered. Worth a later pass if the user wants it: the archive between part 1 and 1087 (format origin), the carousels, and @beasttechx.
 - Remaining accent reels (about 8) and the 'styles', 'laws' reels: sample frames. The 'unslop' reel was sampled in session 13, the 'trends' reel in session 15.
 - Founder-story reels are triaged and skipped: DdoghP_xAkZ, DdrFa3Dxabz, DdtxTeKxPEX, DdZRxaRRH7p, DdeYnPFx03n.
 - Hex values were unreadable in frames; CLOSED 2026-12-10, zoom method recorded in type-color/palette-recipes.md. About 7 accent reels still unsampled for their own hex sets (DfzqwB3y0vS, DgA1lE8xWcG, DfuhfgpRQxa and others).
