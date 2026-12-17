@@ -11,3 +11,5 @@ Source: reels Df7mTtgxcId and DgAxaTNR1QZ (his lists, descriptions as he gave th
 - three-geospatial: volumetric clouds over real 3D maps. A 3D site set in a real place.
 - vgpu: WebGPU library. WebGL Fluid Simulation: neon fluid following the cursor, interactive background.
 - React Three Fiber: React renderer for three.js, its examples page is a good start.
+
+For the four repos from a later list reel (Lenis, GSAP, Vanta.js, ReactBits), with licences, weight and a build order, see `immersion/animation-library-stack.md`.

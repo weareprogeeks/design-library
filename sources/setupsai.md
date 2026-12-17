@@ -65,7 +65,7 @@ Five constants, one variable.
 Remove any one of the five and it stops being recognisable. That is a tighter identity system than most brands run, and it is built from a camera angle and a sentence.
 
 ## Engagement numbers, and what they say
-| Post | Part | Age at read | Likes | Comments | Shares | Saves |
+| Post | Part | Age at read | Likes | Comments | Reposts | Shares |
 |---|---|---|---|---|---|---|
 | `Da2j_4VpeNK` | 1087 | 21w | 302K | 567 | 33.8K | 89.6K |
 | `DeZQO9KPa6U` | 1175 | 9w | 35.9K | 128 | 2,746 | 7,965 |
@@ -73,7 +73,9 @@ Remove any one of the five and it stops being recognisable. That is a tighter id
 | `Dg98AQbg8NM` | 1239 | 1d | 64.9K | 169 | 3,775 | 22.1K |
 | `DhAfdi0B-OI` | 1240 | 1d | 5,813 | 19 | 217 | 1,953 |
 
-Saves run at 22 to 56 percent of likes and comments stay low. People keep these rather than react to them: it is a utility series, and the design serves the save, not the like. The newest post was also the weakest at read time, about an hour old.
+Shares run at 22 to 56 percent of likes and comments stay low. People send these to someone rather than react to them: it is a utility series, and the design serves the forward, not the like. The newest post was also the weakest at read time, about an hour old.
+
+Reading note, corrected 2026-12-17: the four counts in a reel's action column are likes, comments, reposts, shares, in that order, and the save count is not displayed at all (verified by reading each button's own label on `Dej3oaeqrry` the same day). An earlier draft of this file called the last column saves; the figures are shares.
 
 ## Caption grammar
 One sentence, same shape every time: series name, part number, one benefit clause starting with a verb, two or three narrow hashtags, all lowercase, no emoji in the body, no CTA.
@@ -94,7 +96,7 @@ Full mechanics and the build order are in `sections/serialized-series-unit.md`. 
 5. Three narrowing lines, one weight, white, shadow, about 42 percent down the frame.
 6. First screen: the real thing already visible, not a headline over a gradient.
 7. Caption grammar: series, number, verb-led benefit, narrow tags.
-8. Build for the save: exact, complete, takeable.
+8. Build to be sent on: exact, complete, takeable.
 9. A frame that costs nothing per post is worth more than a frame that costs a day per post.
 
 ## Honest limits on this study

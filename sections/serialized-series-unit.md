@@ -85,8 +85,10 @@ His own first comment under every post is the same two words and a smile, "You'r
 
 Transfer: a tile caption that names the series, the number, and one verb-led benefit tells a scanning visitor everything without a description paragraph. Keep the CTA out of the caption and in the first reply, or on the page itself.
 
-## 8. Build for the save, not the like
-Saves run at 22 to 56 percent of likes across the sampled posts: 22.1K saves on 64.9K likes (`Dg98AQbg8NM`), 86.9K on 159K (`Dg41d5CNbmr`), 89.6K on 302K (`Da2j_4VpeNK`), 7,965 on 35.9K (`DeZQO9KPa6U`). Comments stay low in comparison, 19 to 567.
+## 8. Build to be sent on, not just liked
+Shares run at 22 to 56 percent of likes across the sampled posts: 22.1K shares on 64.9K likes (`Dg98AQbg8NM`), 86.9K on 159K (`Dg41d5CNbmr`), 89.6K on 302K (`Da2j_4VpeNK`), 7,965 on 35.9K (`DeZQO9KPa6U`). Comments stay low in comparison, 19 to 567.
+
+The counts in a reel's action column are likes, comments, reposts, shares; the save count is not shown. An earlier draft of this file read the fourth number as saves and built the section title on it. The argument survives the correction but changes shape: a share means someone sent this to a specific person, which is a stronger signal than a private save, and it points at the same design consequence.
 
 The series is a utility, so people keep it rather than react to it. The design consequence for a site: give the visitor something they can take away in one glance, exact and complete, rather than something that makes them feel something and leave. A named technique, a number, a working link, a copyable snippet.
 
@@ -102,4 +104,5 @@ A luxury showcase site is not a content feed, and a visible "part 1,240" counter
 - Cover the title: does the frame still read as one series?
 - Cover the content: is the title block still legible over the busiest frame it will ever sit on?
 - Does the counter point at a series that will still be running in six months?
+- Would someone send this page to one named person? If not, the utility is not sharp enough yet.
 - On a 320px column, do the three lines still sit apart?

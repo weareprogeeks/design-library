@@ -47,6 +47,7 @@ Index
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
+| The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
