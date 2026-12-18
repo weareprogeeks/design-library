@@ -33,6 +33,7 @@ Index
 | AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
 | Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule) | `type-color/palette-recipes.md` |
+| Four gradient recipes by aesthetic (Japanese Swiss, space age, neo-Swiss, ethereal) with sampled stops, grain and the three conditions | `type-color/gradient-recipes-4.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |

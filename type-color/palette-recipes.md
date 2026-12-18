@@ -49,3 +49,5 @@ Builder extension (ours, untested): build a concept site with a colourway switch
 Method, for when a colour is on screen but too small to read: pause the video, then set `transform-origin` on the swatch region and `transform: scale(4.5)` on the video element before screenshotting. Hexes recovered this way: `#020106`, `#F2EFEA`, `#FF2E8A`, `#3F066D`, `#F4F2F6`, `#C3F53A`.
 
 Card format worth reusing on our own pages: colour name in sentence case, a thin rule under it about a third of the card width, hex in monospace caps, all on the colour itself with the label in whichever of black or white stays legible.
+
+Gradients by aesthetic, with sampled stops and the grain rule: `type-color/gradient-recipes-4.md`.
