@@ -55,3 +55,5 @@ Builder extension, ours and untested:
 - Is there grain, and is it over the whole surface rather than only the gradient?
 - Is the card on a solid fill, with the text contrast measurable rather than eyeballed?
 - Is the gradient doing atmosphere while something else carries the information?
+
+> A fifth treatment lives in `type-color/gradient-map-posters.md`: a field built from one black shape, blurred, grained and gradient-mapped into a sunset ramp, with the ramp sampled stop by stop.

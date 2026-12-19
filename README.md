@@ -34,6 +34,7 @@ Index
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
 | Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule) | `type-color/palette-recipes.md` |
 | Four gradient recipes by aesthetic (Japanese Swiss, space age, neo-Swiss, ethereal) with sampled stops, grain and the three conditions | `type-color/gradient-recipes-4.md` |
+| Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |
@@ -47,6 +48,7 @@ Index
 | Poster build-up order, museum-label micro-text, paywall anatomy (0 to 10) | `sections/poster-and-paywall-craft.md` |
 | Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
+| Sports poster system: five moves (strong angle, background motion blur, one grade, micrographics, giant numeral) with the micrographics inventory | `sections/sports-poster-system-5.md` |
 | Escape generic AI-looking output | `craft/anti-slop.md` |
 | Fix a generated page: the five-tool unslop pipeline, its order, and the catalogue-plate look | `craft/unslop-pipeline-5-tools.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
