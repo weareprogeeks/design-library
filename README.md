@@ -38,7 +38,7 @@ Index
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles | `type-color/graphic-styles.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |
-| Footer as a destination: shared anatomy plus 8 illustration treatments (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain) | `sections/footer-design-8.md` |
+| Footer as a destination: shared anatomy plus 16 treatments in two sets (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain; sky swap, high key, speed lines, golden hour, duotone, oil paint, starfield, hatching) | `sections/footer-design-8.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |
 | Pre-publish audit: 17 design polish tips with the web mechanics for each | `craft/polish-audit-17.md` |
 | The 20 AI design trends with a craft-versus-slop test for each | `craft/ai-trends-20.md` |
@@ -53,6 +53,7 @@ Index
 | Fix a generated page: the five-tool unslop pipeline, its order, and the catalogue-plate look | `craft/unslop-pipeline-5-tools.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
+| Ten UI component libraries for killing AI slop, each checked on its own site, with the copy-paste versus dependency rule | `immersion/ui-library-list-10.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
