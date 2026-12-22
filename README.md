@@ -34,6 +34,7 @@ Index
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
 | Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule) | `type-color/palette-recipes.md` |
 | Four gradient recipes by aesthetic (Japanese Swiss, space age, neo-Swiss, ethereal) with sampled stops, grain and the three conditions | `type-color/gradient-recipes-4.md` |
+| Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, and the paper | `type-color/print-simulation.md` |
 | Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles, plus six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients | `type-color/graphic-styles.md` |
