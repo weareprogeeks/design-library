@@ -44,6 +44,7 @@ Index
 | Pre-publish audit: 17 design polish tips with the web mechanics for each | `craft/polish-audit-17.md` |
 | The 20 AI design trends with a craft-versus-slop test for each | `craft/ai-trends-20.md` |
 | Hover effects (spotlight, heat map, halftone, ASCII) and liquid glass | `immersion/hover-and-reveal-effects.md` |
+| Fluted glass: a ribbed sheet over artwork (about 38 ribs per card, type sharp above, field striped too) and three web routes | `immersion/fluted-glass.md` |
 | 10 more named effects (exploded view, before/after hero, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax, dither explosion) | `immersion/named-effects-part-2.md` |
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |
 | Poster build-up order, museum-label micro-text, paywall anatomy (0 to 10) | `sections/poster-and-paywall-craft.md` |
