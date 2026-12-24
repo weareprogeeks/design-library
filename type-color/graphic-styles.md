@@ -29,3 +29,40 @@ Caption tags include `#shibuyapunk`, which is one of the boards not captured in 
 **How to use this.** These are worlds, not layouts: pick one, take its ingredients, and build an original composition. For our luxury concepts only two translate cleanly: **Tech spec** (a spec-sheet product page, or a materials page laid out as a datasheet) and **Ethereal** (a dark single-light hero, which pairs with `type-color/gradient-recipes-4.md`). **Heisei retro** works at low intensity for a food or cafe concept if the density is dialled down. Cybersigilism, Webcore and Neo-Y2K are streetwear, gaming and music worlds; using them for a resort or a restaurant would read as costume.
 
 Builder extension: naming the world precisely in the brief ("tech spec, one electric accent, mono micro type") gets a better first draft than adjectives like "modern" or "premium", which carry no ingredients.
+
+## Twenty archival graphic directions (reel Df7mglXhp1e)
+
+Source: reel `Df7mglXhp1e`, 27.5s, posted 19 Nov 2026, studied 2026-12-25. Action column as rendered: 26.7K likes, 73 comments, 385 reposts, 3,197 shares (the og meta said 11K likes and 37 comments, badly stale). Caption: "Which one's your favourite? Lmk what I missed for part 2", with "every example here is from their posts" crediting luusssso. Tags `#vintagedesign #retrodesign #posterdesign #designhistory #printdesign`.
+
+Format: the same teaching device as `craft/twenty-design-tips.md`. Title "20 Niche + Tasteful Graphics for Design Inspo (in under 30 seconds)", a numbered list filling in two columns, an LED timer, and three printed examples held up per entry at roughly 1.3 seconds each. It ends on a "part 2" teaser, so treat this as twenty of a longer list.
+
+The value is vocabulary and a reading list, not technique: nothing here shows how to make anything. A client says "make it feel like an old travel poster" and the builder should know which archive that means and what is in it.
+
+### The twenty, as named
+1. Y2K Sony ads. 2. Mexico '68 optical art. 3. Patrick Nagel. 4. NASA's graphic manual. 5. Google signs. 6. Psychedelic pop ads. 7. Dieter Rams' Braun. 8. VHS tape covers. 9. Dark Deco. 10. Jet age airline posters. 11. Koichi Sato gradients. 12. Y2K clear plastic. 13. French Open posters. 14. Vintage matchbooks. 15. Mission control rooms. 16. One-colour perfume ads. 17. Italian Futurism ads. 18. Annual report covers. 19. IBM Fortune covers. 20. Moody corporate futurism.
+
+### What the example prints showed
+Each entry had three examples and only some frames caught them, so this is partial and is written as description, not as a recipe.
+
+- **Mexico '68 optical art:** Olympic rings sitting over dense concentric linework that vibrates, warm orange-red on white.
+- **Patrick Nagel:** a red-and-silver portrait illustration, hard graphic planes, no texture.
+- **Google signs:** three photographs of retro roadside signage, the pole-and-panel kind, shot in daylight.
+- **Dieter Rams' Braun:** the T-70 "SUPER COLOR TV" carton, cream board with a rainbow band across the middle, held next to a black VHS sleeve.
+- **VHS tape covers:** a black sleeve carrying a dense spectral graphic, the rainbow-sheen look of 1980s tape packaging.
+- **Dark Deco:** a deep red-to-black gradient poster with one object lit from below, almost no type.
+- **Koichi Sato gradients:** pale ground, a dark cylinder standing on a soft gradient halo, small Japanese type in the top corner.
+- **French Open posters:** a pink-to-red gradient field with a single figure in motion across it.
+- **Vintage matchbooks:** "The Dutch" on a red cover, "Arctic King Safety Matches" on yellow-green, both with dense small print.
+- **Mission control rooms:** photographs of NASA control rooms, consoles in rows, lit red.
+- **Italian Futurism ads:** three Campari posters, flat geometric figures, one dominant colour per poster, the brand name set large.
+- **IBM Fortune covers:** "FORTUNE" masthead covers, flat colour blocks, one with a green-and-red circle grid.
+
+### How to use the list (Builder extension)
+Grouped by what a concept site would actually borrow:
+- **Chromatic and optical** (2, 11, 12, 16, 20): one hue or one gradient, one lit object, type kept small. This family is closest to luxury work; it gives a poster-grade hero without a photograph of a person.
+- **Editorial and archival** (4, 14, 15, 18, 19): documents, mastheads, spec pages, printed matter. Good for a materials page, a provenance section, or an "about the house" page that needs to feel like an archive rather than a brochure.
+- **Commercial pop** (1, 3, 5, 6, 7, 8, 9, 10, 13, 17): mid-century and late-century advertising worlds. Strong, and the easiest to turn into costume. Use one, at low intensity, and never mix two in the same page.
+
+Rule that keeps it honest: pick one direction, go to the real archive material for that direction, take its ingredients (palette, how the type behaves, how the image is treated, the one recurring motif), and build an original composition. Reproducing a specific poster is the line this library does not cross.
+
+The list also works as a naming tool in a brief. "Moody corporate futurism, one-colour print, small caps" gets a better first draft than "premium and modern".

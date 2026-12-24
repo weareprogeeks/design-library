@@ -40,3 +40,25 @@ Indicator 10 in the slop list says pulsing green dots are slop ("drop unless rea
 
 ## Companion: the five-tool pipeline
 `craft/unslop-pipeline-5-tools.md` covers the repair pass as tools: a design system before a look, one custom detail, a style comparison on one page, a component registry for the utility parts, and a measured audit last. The build order there is ours, not the reel's.
+
+## The artefact swap (reels Dfh2rl0Byym and DfcssAvBG7L, "Removing AI Slop" day 6 and day 4)
+
+Source: the same daily series, studied 2026-12-25. `Dfh2rl0Byym` ("Day 6 of Removing AI Slop", 28.9s, posted 9 Nov 2026, 649 likes / 392 comments / 4 reposts / 87 shares as rendered, caption "Let me know what you want me to do next!"). `DfcssAvBG7L` ("Day 4 of Removing AI Slop", 28.0s, posted 7 Nov 2026, 8,191 likes / 4,171 comments / 131 reposts / 2,077 shares, caption "Let me know what I should unslop next 🎨"). Each reel shows the generated screen first with the line "AI gives you", then the rebuild with a small labelled chip naming the move. The series numbering is itself the device already logged in `sections/serialized-series-unit.md`: a fixed title, a day count, one screen per episode.
+
+**Day 6, a purchase confirmation.** The generated version: a lavender-purple gradient card, confetti emoji, "🎉 Thank You For Your Purchase! 🎉", a stacked order summary in grey, a purple pill button "Continue Shopping 🛒", and a row of social icons. The rebuild: a paper-white card with a small "Ink" wordmark, a dotted rule, a boxed coupon with a perforation mark reading "A mug for a friend, on me. Order no. 052", a script signature, and one footer line. The chip names the move as "Line drawing". A later beat shows the same treatment as a letter: "Ink / Order no. 052", "Dear [name]," a short body, a signature.
+
+**Day 4, a login.** The generated version: a pink-to-purple gradient panel, an emoji padlock, "Welcome Back! 😊", two fields, a purple "Log In" button, "Don't have an account? Sign up". The rebuild: a full-bleed photograph of a sunlit cloudscape, a frosted glass card laid over it, one glass pebble object sitting at the top of the card as the identity, "Log in to Window Seat", two quiet fields, a frosted button. The chip names the move as "Microinteraction".
+
+### The moves, generalised (Builder extension)
+1. **Name the real object the screen stands in for.** A purchase confirmation is a receipt or a letter. A login is a boarding pass, a membership card, a key. Then build that object instead of a panel.
+2. **Borrow the object's own typographic hierarchy.** A receipt has mono, rules, a total and an order number. A letter has a salutation, a body and a signature. The hierarchy is the design; no decoration is needed on top of it.
+3. **One physical detail proves it is that object.** A perforation, a signature, a stamp, an order number. One, not four.
+4. **Delete every emoji.** Both rebuilds remove them entirely, and the before-versions are carried almost entirely by them.
+5. **Delete the gradient, or replace it with light.** Day 4 keeps colour as a photograph of a sky rather than a gradient behind the card. A gradient that stands in for light is the tell.
+6. **Identity comes from an object, not an icon.** The glass pebble replaces the padlock emoji; the wordmark replaces the confetti. An icon says what the screen is; an object says who made it.
+7. **Change the register of the copy with the object.** "Thank you for your purchase" becomes "A mug for a friend, on me." The words move with the material.
+
+### Where this is risky
+The swap trades a familiar screen for an unfamiliar one, so the interaction has to stay where the user expects it: the button is still at the bottom of the card, the fields still stack in the same order. In both rebuilds the layout order is unchanged; only the material and the type changed. Keep that discipline and the screen stays usable.
+
+For our luxury concepts the artefact swap is one of the strongest moves available: a booking confirmation as an engraved card, an order as a letterpress receipt, a reservation as a printed place card. It fails when the object is only a skin over a generic layout, which is why the hierarchy in move 2 has to be rebuilt and not restyled.

@@ -37,7 +37,8 @@ Index
 | Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, and the paper | `type-color/print-simulation.md` |
 | Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
-| Neo Swiss and other graphic styles, plus six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients | `type-color/graphic-styles.md` |
+| Neo Swiss and other graphic styles, six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients, and twenty archival graphic directions to draw from | `type-color/graphic-styles.md` |
+| 22 surface treatments that stop a page reading flat (felt, fluted glass, thermal gradients, blueprint grids, halftone, dithered, contour lines, ASCII ...) with a build note and which suit luxury work | `type-color/surface-and-texture-backgrounds.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |
 | Footer as a destination: shared anatomy plus 16 treatments in two sets (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain; sky swap, high key, speed lines, golden hour, duotone, oil paint, starfield, hatching) | `sections/footer-design-8.md` |
 | Audit list: 20 AI slop indicators with replacements | `craft/ai-slop-indicators-20.md` |
@@ -52,11 +53,13 @@ Index
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
 | Halftone poem poster: a photo dissolving into paper, one giant serif word behind the subject, poem and credit, the variant set as "taste is learnable" | `sections/halftone-poem-poster.md` |
 | Sports poster system: five moves (strong angle, background motion blur, one grade, micrographics, giant numeral) with the micrographics inventory | `sections/sports-poster-system-5.md` |
-| Escape generic AI-looking output | `craft/anti-slop.md` |
+| Escape generic AI-looking output, including the artefact swap (a receipt instead of a gradient card, a glass object instead of an icon) | `craft/anti-slop.md` |
+| 20 design tips as a checklist with the CSS for each (alignment, weight, grays, spacing, sentence case, button labels) | `craft/twenty-design-tips.md` |
 | Fix a generated page: the five-tool unslop pipeline, its order, and the catalogue-plate look | `craft/unslop-pipeline-5-tools.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Ten UI component libraries for killing AI slop, each checked on its own site, with the copy-paste versus dependency rule | `immersion/ui-library-list-10.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
+| The queue: 65 unseen reels with their grid positions, and the scan recipe that finds them all | `sources/unseen-queue.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
