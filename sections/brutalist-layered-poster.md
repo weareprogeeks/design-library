@@ -83,3 +83,32 @@ His question is the useful part. Layers 1-3 are structure, layer 4 is mood, laye
 - Count colours: field, ink, one grade. A fourth colour means the grade is not doing its job.
 - Read the micro-text out loud: if it says nothing real, the layer is decoration.
 - Never reuse a real festival, venue or event name, and never lift the original poster's copy or image. The layer order and the ratios are the reusable part.
+
+## Brutalist type poster: the stacked block and the weight ladder (reel DhV7YOyx_dr)
+
+Source: reel `DhV7YOyx_dr`, 18s, posted 24 Dec 2026, studied 2026-12-26. Action column as rendered: 2,223 likes, 3 comments, 40 reposts, 449 shares. Caption in full: "brutalism = graphic design named after raw concrete buildings, so it's blunt on purpose (ex: huge condensed type built into hard blocks, a black and white photo at harsh contrast, a loud colour). this one's a remake of alex socoloff's soft power poster, w/ the pink swapped for lime. it's a study in type weight: 強弱 = strong/weak, and the a's in the corner go from thinnest to heaviest". Credit "IB: Alex Socoloff".
+
+This is a remake, and he says so, so read it as a worked example of a principle and build your own. What transfers is the mechanism, not the composition.
+
+The five-step build, as numbered on screen:
+1. **1/5 the photo.** A tight crop of a leopard's head at high contrast, already close to black and white, sitting as a rectangle on a plain field. It is not decorative background; it is a block with an edge.
+2. **2/5 stack the title.** Two words, one per line, condensed and very heavy, filling the top right as a solid typographic mass.
+3. *(not captured in the frames read: the step that interlocks photo and type)*
+4. **4/5 in Japanese.** A small square block of Japanese characters (強弱, "strong / weak") dropped into the composition, with a mono caption under it and a run of tiny tick marks beside it.
+5. **5/5 background and** the finish: a lime field replaces the white, the photo screens into halftone dots where it overlaps the colour, and the poster gains a caption line "A STUDY IN TYPE WEIGHT", a small "08/10", and the weight ladder.
+
+### The two mechanics worth taking
+
+**The stacked block.** Title words stack one per line and set as a rectangle of ink, not as a line of type. The block's edge becomes a compositional element: it butts against the photo, and the photo's edge cuts into it. Bluntness here is a property of shape, not of font choice. On the web, set the block in a grid cell with no leading slack and let the image overlap its corner by 10 to 20 percent.
+
+**The weight ladder.** The letter `a` repeated six or seven times in a row, from hairline to black, used as a decorative rule at the foot of the poster. It is the whole concept in one device: the poster is about weight, so weight is shown as a scale. Build it with one variable font and a step list rather than several families: `font-variation-settings: 'wght' 100` through `'wght' 900` in even increments, one glyph per step, in a flex row with no gaps. It costs nothing and it reads as authorship, which is exactly the kind of detail that separates a real poster from a generated one.
+
+Two smaller habits from the same poster: Japanese characters used as a graphic block with a translated caption underneath (so the meaning is legible to a client who does not read Japanese), and micro-marks (ticks, a fraction like 08/10) that give the print an editioned feel.
+
+The closing frame shows the system as a four-up: the same treatment applied to TEXT WRAP, ORPHAN, LINE and ALL CAPS, each with its own loud colour (red, blue, yellow, lime) and its own halftone photo. That is the variant wall from layer 6 above, and it is the argument that the treatment is a system and not a one-off.
+
+### Where it does not fit
+Brutalism at this weight is loud by design; it fights the restraint a luxury brief usually asks for. Two usable translations: keep the stacked block and drop the loud colour to paper and one ink, or keep the weight ladder as a small detail inside an otherwise quiet page. Do not run the full treatment on a resort or restaurant concept.
+
+### Limits
+Step 3 was never on screen in the frames read (2, 4.7, 6, 10, 14, 17s), so the interlock is described from the finished poster rather than from the step. The hex of the lime was not sampled; read it as a high-chroma yellow-green. The reel names no tools or fonts.

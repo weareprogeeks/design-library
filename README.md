@@ -37,7 +37,7 @@ Index
 | Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, and the paper | `type-color/print-simulation.md` |
 | Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
-| Neo Swiss and other graphic styles, six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients, and twenty archival graphic directions to draw from | `type-color/graphic-styles.md` |
+| Neo Swiss and other graphic styles, six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients, twenty archival graphic directions to draw from, and the one-asset-five-worlds comparison | `type-color/graphic-styles.md` |
 | 22 surface treatments that stop a page reading flat (felt, fluted glass, thermal gradients, blueprint grids, halftone, dithered, contour lines, ASCII ...) with a build note and which suit luxury work | `type-color/surface-and-texture-backgrounds.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |
 | Footer as a destination: shared anatomy plus 16 treatments in two sets (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain; sky swap, high key, speed lines, golden hour, duotone, oil paint, starfield, hatching) | `sections/footer-design-8.md` |
@@ -50,7 +50,7 @@ Index
 | Patterns from his reference-site lists (scratch reveal, 3D road, particle sculpture, drum carousel, 10 portfolio components) | `immersion/reference-site-patterns.md` |
 | Poster build-up order, museum-label micro-text, paywall anatomy (0 to 10) | `sections/poster-and-paywall-craft.md` |
 | Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
-| Brutalist layered poster: six layers in build order, duotone grade, stop rule | `sections/brutalist-layered-poster.md` |
+| Brutalist layered poster: six layers in build order, duotone grade, stop rule, plus the stacked title block and the type-weight ladder | `sections/brutalist-layered-poster.md` |
 | Halftone poem poster: a photo dissolving into paper, one giant serif word behind the subject, poem and credit, the variant set as "taste is learnable" | `sections/halftone-poem-poster.md` |
 | Sports poster system: five moves (strong angle, background motion blur, one grade, micrographics, giant numeral) with the micrographics inventory | `sections/sports-poster-system-5.md` |
 | Escape generic AI-looking output, including the artefact swap (a receipt instead of a gradient card, a glass object instead of an icon) | `craft/anti-slop.md` |

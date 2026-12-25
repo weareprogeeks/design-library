@@ -66,3 +66,20 @@ Grouped by what a concept site would actually borrow:
 Rule that keeps it honest: pick one direction, go to the real archive material for that direction, take its ingredients (palette, how the type behaves, how the image is treated, the one recurring motif), and build an original composition. Reproducing a specific poster is the line this library does not cross.
 
 The list also works as a naming tool in a brief. "Moody corporate futurism, one-colour print, small caps" gets a better first draft than "premium and modern".
+
+## One asset, five worlds (reel Dgxg-VrRDBA)
+
+Source: reel `Dgxg-VrRDBA`, 24s, posted 10 Dec 2026, studied 2026-12-26. Action column as rendered: 1,570 likes, 9 comments, 6 reposts, 61 shares. Caption: "which of these five would you actually put on your wall?", tags `#posterdesign #graphicdesign #designstyles #y2kdesign #apollo11`.
+
+The device is the point: **one photograph, five treatments, presented as a choice.** Every version uses the same Apollo 11 astronaut, so the only variable is the treatment. Four were captured:
+
+1. **Flat colour poster.** A saturated blue field, "APOLLO 11" in yellow condensed caps at the top, a black serif "1969" across the subject's legs, the astronaut cut out and centred. Type sits on the subject and the field, not beside it.
+2. **The photograph alone.** The frame reduced to the image with its own black space, held up with the caption "cinematic enough?". Worth remembering: sometimes the answer is to stop designing.
+3. **Material swap.** The suit turned chrome, on a blue gradient. The subject survives; its material changes. This is a one-click move with an image model and a very expensive one by hand, which is exactly why it is worth having a rule about when it earns its place.
+4. **Repeated headline field.** "MOON" set six times in stacked rows, alternating lime outline and lime fill, with the astronaut screened to halftone black and white on top. The word becomes the background texture; the subject is the only photographic thing.
+
+A fifth is named in the caption's tags (`#y2kdesign`) but was not on screen in the frames read.
+
+**Why the format is worth keeping.** It is the cheapest way to explore direction, and the cheapest way to brief a client: one asset, five finished treatments, one question ("which would you actually put on your wall?"). It also proves something about treatment that is easy to forget when building: the asset matters far less than the world you put it in. For our concepts, run the same exercise with the client's own hero photograph before committing to a direction, and present four or five, not one.
+
+The transferable rule inside each version: the treatment is a single decision (colour field, chrome, repetition), carried all the way, with the photograph never fighting it. Mixed treatments are what make a poster look assembled rather than designed.
