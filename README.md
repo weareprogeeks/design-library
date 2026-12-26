@@ -32,7 +32,7 @@ Index
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
 | AI-chat and password-field patterns | `interaction/ai-and-password-patterns.md` |
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
-| Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule) | `type-color/palette-recipes.md` |
+| Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule), and how he presents a palette: name plus hex chip, one finished surface, one mood word | `type-color/palette-recipes.md` |
 | Four gradient recipes by aesthetic (Japanese Swiss, space age, neo-Swiss, ethereal) with sampled stops, grain and the three conditions | `type-color/gradient-recipes-4.md` |
 | Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, and the paper | `type-color/print-simulation.md` |
 | Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
@@ -53,13 +53,13 @@ Index
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule, plus the stacked title block and the type-weight ladder | `sections/brutalist-layered-poster.md` |
 | Halftone poem poster: a photo dissolving into paper, one giant serif word behind the subject, poem and credit, the variant set as "taste is learnable" | `sections/halftone-poem-poster.md` |
 | Sports poster system: five moves (strong angle, background motion blur, one grade, micrographics, giant numeral) with the micrographics inventory | `sections/sports-poster-system-5.md` |
-| Escape generic AI-looking output, including the artefact swap (a receipt instead of a gradient card, a glass object instead of an icon) | `craft/anti-slop.md` |
+| Escape generic AI-looking output, including the artefact swap (a receipt instead of a gradient card, a glass object instead of an icon) and the twenty-move repair order | `craft/anti-slop.md` |
 | 20 design tips as a checklist with the CSS for each (alignment, weight, grays, spacing, sentence case, button labels) | `craft/twenty-design-tips.md` |
 | Fix a generated page: the five-tool unslop pipeline, its order, and the catalogue-plate look | `craft/unslop-pipeline-5-tools.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Ten UI component libraries for killing AI slop, each checked on its own site, with the copy-paste versus dependency rule | `immersion/ui-library-list-10.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
-| The queue: 65 unseen reels with their grid positions, and the scan recipe that finds them all | `sources/unseen-queue.md` |
+| The queue: 57 unseen reels with their grid positions, the scan recipe that finds them all, and triage notes on the ones ruled out | `sources/unseen-queue.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |

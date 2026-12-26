@@ -51,3 +51,19 @@ Method, for when a colour is on screen but too small to read: pause the video, t
 Card format worth reusing on our own pages: colour name in sentence case, a thin rule under it about a third of the card width, hex in monospace caps, all on the colour itself with the label in whichever of black or white stays legible.
 
 Gradients by aesthetic, with sampled stops and the grain rule: `type-color/gradient-recipes-4.md`.
+
+## How he presents a palette (reel DfSbrNrR3Gu)
+
+Source: reel `DfSbrNrR3Gu`, 23s, posted 3 Nov 2026, studied 2026-12-27. Action column as rendered: 18,181 likes, 1,134 comments, 70 reposts, 1,215 shares. Caption: "Shoutout @niki.aroca for the format!!", tags `#tech #design #ai #uidesign #claude`.
+
+The device, not the colours, is the useful part: each palette appears as a **swatch chip with the colour's name and its hex**, floating beside a card that shows the palette **already applied to a finished surface**, with a one-word or one-line caption naming the mood. Three that were captured:
+
+- **Dusk Blue / Midnight Navy** over a hero reading "Done by morning." on a deep navy field with a pale sky gradient, a halftone cloud and a city skyline along the bottom. Caption: "It's calm."
+- **Oxblood Red / Apricot Glow** over a red halftone portrait poster with a damask pattern behind the subject. Caption: "and apricot glow."
+- **Chalk White** alone over a near-white card holding a photograph of a metal object, no colour at all. The point being that "no accent" is a palette.
+
+The hex values on the chips were too small to read at full frame and no zoom crop was taken, so no hex is logged here. The colours are described qualitatively instead. Read `type-color/palette-recipes.md` above for sampled hexes from other reels.
+
+**Why the format works, and how to use it.** A named colour with a hex is a specification; a colour name alone is a mood. Showing the pair on a real surface answers the question a client actually has ("what will it look like?") without a style guide. For our concept work: name every colour in the palette, print the hex beside the name, and show each palette on one finished section rather than on a row of chips. Add the one-word mood caption; it does more work than a paragraph.
+
+The pairing rule visible in two of the three: one dark, saturated field colour plus one warm light accent, and nothing else. Chalk White is the third case, where the absence of an accent is the choice.
