@@ -60,6 +60,6 @@ Index
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Ten UI component libraries for killing AI slop, each checked on its own site, with the copy-paste versus dependency rule | `immersion/ui-library-list-10.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
-| The queue: 57 unseen reels with their grid positions, the scan recipe that finds them all, and triage notes on the ones ruled out | `sources/unseen-queue.md` |
+| The queue: 57 unseen reels in two tiers (14 design-era codes to study, 43 vlog-era codes ruled out with evidence), the scan recipe that finds them all, and triage notes | `sources/unseen-queue.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
