@@ -115,3 +115,34 @@ Two ways, no library needed:
 For a scroll version, give each slice a different multiplier on the same scroll progress (0.6 to 1.4). The base stays fixed, the outer slices run, and the parallax does the dispersing without any timeline.
 
 **When to use it:** architecture, property, product and hardware pages, where the object has to stay recognisable while the page moves. Not portraits: a face is the first thing to break when features are sliced, and the effect turns ugly rather than premium.
+
+## The ten 90s style names, with his date ranges (reel DhiX1s4xVQL)
+
+Source: reel `DhiX1s4xVQL`, posted 29 Dec 2026, 18.5s. Engagement **as rendered: 7,594 likes / 24 comments / 220 reposts / 1,274 shares**; og:description said 5,671 likes / 13 comments, stale. The caption is the reference: "Rough dates if you want to look any of these up". Tags: #90sdesign #90saesthetic #retrofuture #frasurbane #genxsoftclub.
+
+The format first, because it is reusable: one card per style, each a **named moodboard**. A crumpled gold-yellow paper field, the style's name centred at the top in a serif, and a collage of four or five period images under it, with him talking in the lower third. Cards change every 1.5 to 2 seconds. It is the cheapest way to present ten directions in eighteen seconds, and it is the same exercise as the one-asset-five-worlds section above, run across a decade instead of across treatments.
+
+### The list (his names, his date ranges)
+
+| Style | His dates | What his board shows (read off the frames) |
+| --- | --- | --- |
+| Super Realism | 1970s to early 90s | Chrome rabbit sculpture, a Coca-Cola cloud-and-surfer scene, a chrome female cyborg head with human lips, a plate of bacon and eggs. Polished metal on black, with washed pastel skies |
+| Frasurbane | late 80s to mid 90s | Warm dark interior with low lamps, a black leather folio, brass tools and instruments, a green polo on red leather. Olive and brown, low light, heritage serif |
+| Blobjects | late 80s to mid 2000s | iMac G3 in five candy colours fanned like a flower, an organic green blob chair, a clear aluminium mouse, a "Less flower. More power." fan graphic. Translucent plastic, bulbous forms |
+| Gen X Soft Club | early 90s to mid 2000s | Moby Play cover, a teal 3D office interior, a green-lit portrait, a Prada campaign in metallic blue. Cool teal and green, glossy, blurred, small type |
+| Neon Surf | late 80s to early 90s | not captured: the card did not fall on any of the nine frames sampled (the title b-roll city with a highway at 3s is the closest thing on screen, and it is not labelled, so it is not attributed here) |
+| Japanese Postmodernism | 1980s | A red poster of yellow and blue 3D blocks, a black rainbow-arc poster, a blue earth sphere, a "MOTION POSTER" rainbow gradient with letters cut in a column. Saturated primaries, rainbow gradients |
+| Global Village Coffeehouse | late 80s to mid 90s | A Starbucks "Arabian Mocha Sanani" poster with an eye in an ornate frame, coffee tins, a naive crowd illustration, a warm shop interior with baskets. Earthy reds, browns and golds, hand-drawn |
+| Utopian Scholastic | late 80s to late 90s | DK Eyewitness "Encyclopedia of Science", an "Explore Your World" jaguar cover, an Encarta-style globe, a plate of insects, "Buy your Parents to come to the Museum". Airbrushed cut-outs on blue sky, educational publishing |
+| Factory Pomo | late 80s to early 90s | A retro-futurist figure with a sunburst head over circuit lines, a watch ad with roman numerals and a red motorcycle, an "Agile Manufacturing" poster with leopards and gears, a handbook cover of gears. Industrial orange and red on blue, condensed type |
+| Cyberpunk | 1980s | Neuromancer cover (grid and visor), the Akira poster with its red bike, a dense neon city illustration, a rainbow-smeared figure. Neon on black, Japanese type, glitch |
+
+Eight of the ten cards were captured on frames. Neon Surf is the one I did not see labelled.
+
+### How to use this (Builder extension)
+
+- **A name is a search key, not a style.** Each of these gives you twenty years of period references to pull from in one search, which is far faster than describing "warm browns and brass" to a model. Take the references, not the artifacts: never lift the posters in his boards.
+- **One style per page, and only as a surface.** These are nostalgia codes. The premium version is a modern structure wearing one period's palette, material and type, not a period layout with modern content dropped in.
+- **The material is what carries it.** Each of the ten is one material decision before it is a colour decision: chrome (Super Realism), leather (Frasurbane), translucent plastic (Blobjects), metallic fabric (Gen X Soft Club), airbrushed photographic cut-out (Utopian Scholastic), enamel and gear (Factory Pomo), neon on black (Cyberpunk). Pick the material first and the palette follows.
+- **The dates are his, and they are approximate.** Useful for orienting a search; do not present them to a client as design history. Treat the range as "look here", not as a citation.
+- **For our concepts, the card format is the deliverable.** Four to five reference images plus a serif name on a textured field, one card per direction, is a better client question than a paragraph of adjectives, and it is what this library should hand over when a concept needs a direction decision.
