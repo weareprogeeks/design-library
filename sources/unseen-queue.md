@@ -1,10 +1,10 @@
 # Unseen reels: the queue
 
-Snapshot taken 2026-12-29 (session 31). The profile header read 158 posts and a full grid scan returned all 158 codes in grid order. **53 are unstudied, and none of them is a design reel.** The two new codes (posted 28 Dec: `Dhga_iNRW4_`, `Dhga5HXxxFT`) were studied in session 31 and are not in the queue.
+Snapshot taken 2026-12-30 (session 32). The profile header read 159 posts; the grid scan returned 156 of them (three old codes deep in the grid were not reached, which does not affect the diff because they are already accounted for). **53 are unstudied, and none of them is a design reel.** New codes studied and not in the queue: `Dhga_iNRW4_` and `Dhga5HXxxFT` (posted 28 Dec, session 31), `DhiX1s4xVQL` (posted 29 Dec, session 32).
 
 That is the finding of sessions 28 and 29, and it closes the backlog. Every unstudied code has been looked at by caption: the 43 in the vlog band (grid positions 105 and deeper, dates April 2025 to September 2026) are founder vlogs, build-in-public diaries, tech commentary and reverse-engineering builds, and the 10 still listed above position 105 are reverse-engineering builds, tech commentary, or not his posts at all. The design teaching only runs from late October 2026 to now, and every design post in that window has been studied.
 
-**What this file is for now.** Not a work queue. A record, so a later session can see that the grid was covered and does not reopen a vlog by accident. The daily job is the scan: run it, diff against the codes in this repo, and study anything new at the front of the grid. Two posts arrived on 26 Dec and both were studied in session 29 (`Dha6Ap7RIOU`, `Dha55eHRoLS`). Two more arrived on 28 Dec and both were studied in session 31 (`Dhga_iNRW4_`, `Dhga5HXxxFT`).
+**What this file is for now.** Not a work queue. A record, so a later session can see that the grid was covered and does not reopen a vlog by accident. The daily job is the scan: run it, diff against the codes in this repo, and study anything new at the front of the grid. Two posts arrived on 26 Dec and both were studied in session 29 (`Dha6Ap7RIOU`, `Dha55eHRoLS`). Two more arrived on 28 Dec and both were studied in session 31 (`Dhga_iNRW4_`, `Dhga5HXxxFT`). One arrived on 29 Dec and was studied in session 32 (`DhiX1s4xVQL`).
 
 ## The vlog band: 43 codes, ruled out
 
